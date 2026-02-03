@@ -1,0 +1,101 @@
+{
+  "categorias": [
+    {
+      "nome": "Jogos de Tabuleiro",
+      "descricao": "Jogos estratégicos, educacionais e de diversão para toda a família. Inclui clássicos e lançamentos modernos."
+    },
+    {
+      "nome": "Action Figures",
+      "descricao": "Miniaturas colecionáveis de super-heróis, animes, filmes e séries. Perfeito para colecionadores."
+    },
+    {
+      "nome": "Livros de Ficção",
+      "descricao": "Obras de ficção científica, fantasia e distopia. Edições especiais e primeiras edições."
+    },
+    {
+      "nome": "Mangás e HQs",
+      "descricao": "Mangás completos, HQs americanas e brasileiras. Todas as séries populares em estoque."
+    },
+    {
+      "nome": "Funko Pop",
+      "descricao": "Coleção completa de Funko Pops de diversos filmes, séries e animes."
+    }
+  ],
+  "produtos": [
+    {
+      "nome": "Catan - Jogo de Estratégia",
+      "descricao": "Jogo clássico de estratégia e negociação para 2-4 jogadores. Construa cidades e estradas em uma ilha fictícia.",
+      "preco": 89.90,
+      "estoque": 15,
+      "categoria": "Jogos de Tabuleiro"
+    },
+    {
+      "nome": "Ticket to Ride - Europa",
+      "descricao": "Jogo de estratégia sobre ferrovias. Crie rotas de trem pela Europa.",
+      "preco": 129.90,
+      "estoque": 8,
+      "categoria": "Jogos de Tabuleiro"
+    },
+    {
+      "nome": "Batman Premium Figure - DC Collectibles",
+      "descricao": "Figura colecionável premium do Batman com detalhes incríveis e articulações.",
+      "preco": 159.90,
+      "estoque": 5,
+      "categoria": "Action Figures"
+    },
+    {
+      "nome": "Goku Super Saiyan - S.H. Figuarts",
+      "descricao": "Action figure articulada do Goku em sua forma Super Saiyan. Base incluída.",
+      "preco": 199.90,
+      "estoque": 10,
+      "categoria": "Action Figures"
+    },
+    {
+      "nome": "Dune - Frank Herbert",
+      "descricao": "Clássico absoluto de ficção científica. A história épica de Paul Atreides em Arrakis.",
+      "preco": 45.90,
+      "estoque": 25,
+      "categoria": "Livros de Ficção"
+    },
+    {
+      "nome": "1984 - George Orwell",
+      "descricao": "Distopia clássica que retrata um futuro totalitário assustador.",
+      "preco": 35.90,
+      "estoque": 30,
+      "categoria": "Livros de Ficção"
+    },
+    {
+      "nome": "One Piece - Volume 1",
+      "descricao": "Primeiro volume da série manga mais vendida do mundo. O começo da aventura de Luffy.",
+      "preco": 39.90,
+      "estoque": 40,
+      "categoria": "Mangás e HQs"
+    },
+    {
+      "nome": "Naruto - Volume 1",
+      "descricao": "Primeiro volume do mangá clássico Naruto. A origem de um ninja determinado.",
+      "preco": 39.90,
+      "estoque": 35,
+      "categoria": "Mangás e HQs"
+    },
+    {
+      "nome": "Funko Pop - Iron Man",
+      "descricao": "Funko Pop do Iron Man em sua armadura vermelha e dourada.",
+      "preco": 79.90,
+      "estoque": 20,
+      "categoria": "Funko Pop"
+    },
+    {
+      "nome": "Funko Pop - Batman",
+      "descricao": "Funko Pop do Batman com sua icônica capa preta.",
+      "preco": 79.90,
+      "estoque": 18,
+      "categoria": "Funko Pop"
+    }
+  ],
+  "observacoes": {
+    "instrucoes": "Este arquivo JSON contém dados de exemplo para seed do banco de dados",
+    "como_usar": "1. Criar as categorias na ordem listada\n2. Notar o ID retornado de cada categoria\n3. Criar os produtos usando o ID da categoria correspondente",
+    "importante": "Os preços e estoques são meramente exemplares e podem ser ajustados conforme necessário"
+  }
+}
